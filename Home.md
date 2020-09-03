@@ -10,3 +10,6 @@ https://github.com/features/project-management/
 
 Managing Issues in Git:
 https://docs.github.com/en/github/managing-your-work-on-github/managing-your-work-with-issues
+
+Firebase in React Tutorial (Authentication demo):
+https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial
