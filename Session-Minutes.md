@@ -5,3 +5,12 @@
 3) Import firebase settings to index.html
 3) Began creation of firebase component
 * Put firebase component on react context, making it available through the application
+
+9/8/2020
+1) Played around with context and learned about its use
+2) Created a test user in firebase
+3) Spend time understanding firebase provider and consumer, particularly implementing consumer
+4) Spent time talking about database use. Choose between cloud firestore and real time database. Chose real time database for simplicity and no need for complex queries
+5) Thomas got git permission and was able to push
+6) Learned more about debugging in react
+* Next meeting implementing sign up and sign in also taking a look at setting up database for user info
