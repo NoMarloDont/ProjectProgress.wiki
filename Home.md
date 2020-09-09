@@ -18,3 +18,6 @@ https://docs.github.com/en/github/managing-your-work-on-github/managing-your-wor
 
 Firebase in React Tutorial (Authentication demo):
 https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial
+
+Structuring Firebase's Realtime Database: 
+https://firebase.google.com/docs/database/web/structure-data
