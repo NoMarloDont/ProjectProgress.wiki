@@ -1,10 +1,8 @@
-9/2/2020
-1) Troubleshoot discord screensharing
-2) Setup firebase project on (hoang.thomas.p@gmail.com)
-* Following along with https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial
-3) Import firebase settings to index.html
-3) Began creation of firebase component
-* Put firebase component on react context, making it available through the application
+9/9/2020
+1) Created Sign In page
+2) Create withFirebase wrapper
+3) Validated Sign Up and Sign In flow using the sign in form
+4) Stored currently authenticated user in state (app.js)
 
 9/8/2020
 1) Played around with context and learned about its use
@@ -14,3 +12,12 @@
 5) Thomas got git permission and was able to push
 6) Learned more about debugging in react
 * Next meeting implementing sign up and sign in also taking a look at setting up database for user info
+
+9/2/2020
+1) Troubleshoot discord screensharing
+2) Setup firebase project on (hoang.thomas.p@gmail.com)
+* Following along with https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial
+3) Import firebase settings to index.html
+3) Began creation of firebase component
+* Put firebase component on react context, making it available through the application
+
