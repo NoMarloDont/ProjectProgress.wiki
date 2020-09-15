@@ -1,3 +1,8 @@
+9/14/2020
+1) Styled the SignIn page with material ui input and button
+2) Style for format of the page
+3) Learned to override material ui component styling with makeStyle from material-ui/core
+
 9/9/2020
 1) Created Sign In page
 2) Create withFirebase wrapper
