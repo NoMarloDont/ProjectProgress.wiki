@@ -1,3 +1,8 @@
+9/16/2020 (Driver: Thomas)
+1) Created SignUp Page, including sign up function from firebase
+2) Added React Router to app
+3) Added React Router Links to sign in and sign up pages
+
 9/14/2020
 1) Styled the SignIn page with material ui input and button
 2) Style for format of the page
