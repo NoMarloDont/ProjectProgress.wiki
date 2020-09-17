@@ -21,3 +21,6 @@ https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial
 
 Structuring Firebase's Realtime Database: 
 https://firebase.google.com/docs/database/web/structure-data
+
+Routing:
+https://reactrouter.com/web/example/basic
