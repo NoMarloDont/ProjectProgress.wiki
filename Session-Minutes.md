@@ -1,3 +1,10 @@
+9/17/2020 (Driver: Charles)
+1) Created navbar with authenticated user icon
+2) Created logic to display user icon based on authentication
+3) Drop down menu with sign out button from user icon
+3) Added clean up on onAuthStateChange to stop listening
+4) Completed login logout flow
+
 9/16/2020 (Driver: Thomas)
 1) Created SignUp Page, including sign up function from firebase
 2) Added React Router to app
