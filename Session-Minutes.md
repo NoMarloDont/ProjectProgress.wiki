@@ -1,3 +1,10 @@
+9/21/2020 (Driver: Thomas)
+1) Added placeholder Projects list page
+2) Researched firebase realtime database api
+3) Created test data in firebase realtime database
+4) Worked on authentication flow, redirects to and from auth vs other pages when logged in
+5) Recruited Marlo to assist in debugging process
+
 9/17/2020 (Driver: Charles)
 1) Created navbar with authenticated user icon
 2) Created logic to display user icon based on authentication
