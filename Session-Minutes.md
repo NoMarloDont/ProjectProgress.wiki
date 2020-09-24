@@ -1,3 +1,12 @@
+9/23/2020 (Driver: Thomas)
+1) Created Project Card
+2) Added mui grid to projects list
+3) Started styling
+4) Debugged styling issues
+
+9/22/2020 (Driver: Charlie)
+1) Added project list call, added projects list
+
 9/21/2020 (Driver: Thomas)
 1) Added placeholder Projects list page
 2) Researched firebase realtime database api
