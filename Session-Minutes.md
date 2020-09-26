@@ -1,3 +1,9 @@
+9/25/2020 (Driver: Charlie)
+1) Fixed projects css (added padding left and changed size of project card)
+2) Added add button to project page
+3) Created reusable modal component
+4) Completed modal ui for creating a project
+
 9/23/2020 (Driver: Thomas)
 1) Created Project Card
 2) Added mui grid to projects list
