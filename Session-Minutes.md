@@ -1,3 +1,9 @@
+9/28/2020 (Driver: Thomas)
+1) Added Project Updates page
+2) Added Create Project function, successfully creates projects from create project page
+3) Created query for project updates
+4) Started work on styling of update cards
+
 9/25/2020 (Driver: Charlie)
 1) Fixed projects css (added padding left and changed size of project card)
 2) Added add button to project page
