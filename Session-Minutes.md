@@ -1,3 +1,10 @@
+9/29/2020 (Driver: Charlie)
+1) Fixed update card css
+2) Created add update function
+3) Closed and updated update feed on create update action
+4) Changed project and update ids
+5) Created add update form
+
 9/28/2020 (Driver: Thomas)
 1) Added Project Updates page
 2) Added Create Project function, successfully creates projects from create project page
