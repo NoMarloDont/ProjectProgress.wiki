@@ -1,3 +1,7 @@
+10/1/2020 (Driver: Thomas)
+1) Created Cloudinary Account (Under Thomas)
+2) Created flow for uploading photo to cloudinary from add projects
+
 9/29/2020 (Driver: Charlie)
 1) Fixed update card css
 2) Created add update function
