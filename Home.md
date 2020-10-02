@@ -24,3 +24,10 @@ https://firebase.google.com/docs/database/web/structure-data
 
 Routing:
 https://reactrouter.com/web/example/basic
+
+Uploading Images to Cloudinary with a React App:
+https://dev.to/emkaydauda/uploading-images-to-cloudinary-with-a-react-app-4h47
+
+Cloudinary Upload Presets:
+https://cloudinary.com/documentation/upload_presets
+
