@@ -1,3 +1,9 @@
+10/3/2020 (Driver: Charlie)
+1) Created upload preview on the modal
+2) Able to display project cards with image from cloudinary
+3) Welcome message with project name in the update page
+4) Navigation to update page from create project
+
 10/1/2020 (Driver: Thomas)
 1) Created Cloudinary Account (Under Thomas)
 2) Created flow for uploading photo to cloudinary from add projects
