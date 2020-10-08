@@ -1,3 +1,7 @@
+10/7/2020 (Driver: Thomas, Guest Navigator: Marlo)
+1) Added photo upload to add update modal
+2) Added back button to project page
+
 10/3/2020 (Driver: Charlie)
 1) Created upload preview on the modal
 2) Able to display project cards with image from cloudinary
