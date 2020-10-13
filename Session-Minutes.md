@@ -1,3 +1,9 @@
+10/12/2020 (Driver: Charlie, Guest Navigator: Marlo)
+1) Added username to the signup
+2) Added username to intro message for projects and update page
+3) Added edit username modal and menu item to navbar
+4) Ran into issue of editing username is not triggering function to retrieve new username. Solution for now is prop drilling the function to retrieve username to components that needed it. Alternative solution is global state management ex: redux / context.
+
 10/7/2020 (Driver: Thomas, Guest Navigator: Marlo)
 1) Added photo upload to add update modal
 2) Added back button to project page
