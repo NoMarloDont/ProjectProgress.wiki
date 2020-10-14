@@ -1,3 +1,7 @@
+10/13/2020 (Driver: Thomas)
+1) Added settings icon to project card
+2) Added state change for displaying settings options
+
 10/12/2020 (Driver: Charlie, Guest Navigator: Marlo)
 1) Added username to the signup
 2) Added username to intro message for projects and update page
