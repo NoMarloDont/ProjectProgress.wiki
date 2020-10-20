@@ -1,9 +1,13 @@
+10/19/2020 (Driver: Thomas)
+1) Added delete to project settings, added delete function for firebase
+2) Added settings to updates
+
 10/15/2020 (Driver: Charlie, Guest Navigator: Marlo)
 1) Map edit button to revamped create project modal
 2) Figured out how to close settings project card when editing complete
 3) Figured out we are able to set jsx as state
 
-10/13/2020 (Driver: Thomas)
+10/13/2020 (Driver: Thomas, Guest Navigator: Marlo)
 1) Added settings icon to project card
 2) Added state change for displaying settings options
 
