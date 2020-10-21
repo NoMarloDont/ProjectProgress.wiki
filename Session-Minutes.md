@@ -1,3 +1,7 @@
+10/20/2020 (Driver: Charlie)
+1) Added edit modal and edit functionality to updates
+2) Added delete modal and delete functionality to updates
+
 10/19/2020 (Driver: Thomas)
 1) Added delete to project settings, added delete function for firebase
 2) Added settings to updates
