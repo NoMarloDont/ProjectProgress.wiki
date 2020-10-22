@@ -1,3 +1,6 @@
+10/21/2020 (Driver: Thomas)
+1) Began implementing UI Context.
+
 10/20/2020 (Driver: Charlie)
 1) Added edit modal and edit functionality to updates
 2) Added delete modal and delete functionality to updates
