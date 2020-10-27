@@ -1,3 +1,6 @@
+10/26/2020 (Driver: Thomas)
+2) Finished implementing UI Context. 
+
 10/21/2020 (Driver: Thomas)
 1) Began implementing UI Context.
 
